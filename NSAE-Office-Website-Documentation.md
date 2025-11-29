@@ -1,5 +1,3 @@
-# NSAE Office Website Documentation
-
 Welcome to the NSAE Office website documentation! This wiki provides comprehensive guides for contributors to understand, maintain, and create content for the website.
 
 ## 📚 Table of Contents
