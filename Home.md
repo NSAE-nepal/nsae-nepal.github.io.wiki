@@ -12,7 +12,6 @@ Welcome to the NSAE Office website documentation! This wiki provides comprehensi
 ### Content Collections
 - [Posts Collection](Posts-Collection) - Blog posts, news, and notices
 - [Events Collection](Events-Collection) - Manage events, workshops, and trainings
-- [Resources Collection](Resources-Collection) - Documents, forms, and reports
 - [Authors Collection](Authors-Collection) - Author profiles and information
 - [Committee Collection](Committee-Collection) - Committee member details
 - [Banners Collection](Banners-Collection) - Homepage banners and announcements
